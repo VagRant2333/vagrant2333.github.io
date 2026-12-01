@@ -6,7 +6,7 @@
     <title>{{ page.title | escape }}</title>
     <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
     <meta name="author" content="Shenling Qiu">
-    <meta name="theme-color" content="#142925">
+    <meta name="theme-color" content="#faf9f7">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ page.title | escape }}">
     <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
@@ -14,7 +14,7 @@
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23142925'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23b1eddb'%3ES%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23244393'/%3E%3Ctext x='50%25' y='66%25' text-anchor='middle' font-family='Georgia,serif' font-size='27' fill='white'%3ESQ%3C/text%3E%3C/svg%3E"
     >
     <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
   </head>
@@ -22,47 +22,57 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="wrap nav" aria-label="Primary">
-        <a class="wordmark" href="#top">Shenling Qiu</a>
+        <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SQ</span><span>Shenling Qiu</span></a>
         <ul class="nav-links">
           <li><a href="#research">Research</a></li>
-          <li><a href="#work">Work</a></li>
+          <li><a href="#work">Papers</a></li>
           <li><a href="#background">Background</a></li>
+          <li><a href="#personal">Off hours</a></li>
         </ul>
       </nav>
     </header>
 
     <main id="main">
-      <section class="masthead" aria-labelledby="name">
-        <div class="wrap masthead-inner">
-          <div class="identity">
-            <p class="label">Embodied AI / Robot Learning</p>
-            <h1 id="name">Shenling Qiu</h1>
-          </div>
-          <div class="portrait">
-            <img src="{{ '/assets/img/photo_v1-800.webp' | relative_url }}" alt="Shenling Qiu working at a laptop" width="800" height="534">
-          </div>
-          <div class="intro">
-            <p>
-              Lately, I&rsquo;ve been looking at what vision-language-action models learn during pretraining. I&rsquo;m also curious how robots follow
-              a plan when things don&rsquo;t go as expected.
-            </p>
-            <p class="phd-plans">I plan to apply for <strong>Fall&nbsp;2028</strong> PhD admission in robotics, AI, or computer science.</p>
-          </div>
-          <p class="affiliation">Galaxea AI Pretraining Team <span aria-hidden="true">/</span> Fudan University</p>
-          <ul class="contact-links masthead-links" aria-label="Contact">
-            <li><a href="mailto:slqiu24@m.fudan.edu.cn">Email</a></li>
-            <li><a href="https://github.com/VagRant2333" rel="me">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/shenling-qiu-b666793b8" rel="me">LinkedIn</a></li>
-            <li><a href="https://x.com/VagRant2333" rel="me" aria-label="X profile">X</a></li>
-            <li><a href="https://scholar.google.com/citations?user=iUxSdFwAAAAJ" rel="me">Google Scholar</a></li>
-          </ul>
+      <section class="wrap masthead" aria-labelledby="name">
+        <div class="identity">
+          <p class="label discipline">Embodied AI <span aria-hidden="true">/</span> Robot learning</p>
+          <h1 id="name">Shenling Qiu</h1>
         </div>
+        <figure class="portrait">
+          <div class="portrait-print">
+            <img
+              src="{{ '/assets/img/photo_v1-800.webp' | relative_url }}"
+              alt="Shenling Qiu working at a laptop"
+              width="800"
+              height="534"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption><span>Portrait</span><span>At the keyboard</span></figcaption>
+        </figure>
+        <div class="intro">
+          <p class="affiliation">
+            I study computer science at <a href="#background">Fudan University</a> and work on pretraining at <a href="#research">Galaxea AI</a>.
+          </p>
+          <p>
+            Lately, I&rsquo;ve been looking at what vision-language-action models learn during pretraining. I&rsquo;m also curious how robots follow a
+            plan when things don&rsquo;t go as expected.
+          </p>
+          <p class="phd-plans"><strong>Fall&nbsp;2028</strong><span>I plan to apply to PhD programs in robotics, AI, or computer science.</span></p>
+        </div>
+        <ul class="contact-links masthead-links" aria-label="Contact">
+          <li><a href="mailto:slqiu24@m.fudan.edu.cn">Email</a></li>
+          <li><a href="https://github.com/VagRant2333" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/shenling-qiu-b666793b8" rel="me">LinkedIn</a></li>
+          <li><a href="https://x.com/VagRant2333" rel="me" aria-label="X profile">X</a></li>
+          <li><a href="https://scholar.google.com/citations?user=iUxSdFwAAAAJ" rel="me">Google Scholar</a></li>
+        </ul>
       </section>
 
       <section class="wrap section" id="research" aria-labelledby="research-title">
         <header class="section-heading">
-          <p class="label">Current research</p>
-          <h2 id="research-title">Pretraining &amp; control</h2>
+          <p class="label">Research</p>
+          <h2 id="research-title">Current questions</h2>
         </header>
         <div class="research-content">
           <article class="current-role">
@@ -100,7 +110,7 @@
         <section class="wrap section" id="work" aria-labelledby="work-title">
           <header class="section-heading">
             <p class="label">Publications</p>
-            <h2 id="work-title">Selected work</h2>
+            <h2 id="work-title">Papers</h2>
           </header>
           <div class="publications">
             <article class="paper" id="g07">
@@ -140,8 +150,8 @@
 
       <section class="wrap section" id="background" aria-labelledby="background-title">
         <header class="section-heading">
-          <p class="label">Education &amp; experience</p>
-          <h2 id="background-title">Background</h2>
+          <p class="label">Background</p>
+          <h2 id="background-title">Education &amp; experience</h2>
         </header>
         <div class="timeline">
           <article>
@@ -194,8 +204,9 @@
         </div>
       </section>
 
-      <section class="wrap section personal" aria-labelledby="personal-title">
+      <section class="wrap section personal" id="personal" aria-labelledby="personal-title">
         <header class="section-heading">
+          <p class="label">Personal</p>
           <h2 id="personal-title">Outside the lab</h2>
         </header>
         <p>
@@ -207,7 +218,7 @@
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <p>Shenling Qiu</p>
+        <a class="footer-home" href="#top">Shenling Qiu <span aria-hidden="true">&uarr;</span><span class="sr-only">, back to top</span></a>
         <ul class="contact-links" aria-label="Contact">
           <li><a href="mailto:slqiu24@m.fudan.edu.cn">Email</a></li>
           <li><a href="https://github.com/VagRant2333" rel="me">GitHub</a></li>
