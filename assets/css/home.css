@@ -1,3 +1,20 @@
+@font-face {
+  font-family: Newsreader;
+  src: url("../fonts/newsreader-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("../fonts/noto-serif-sc-name.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+51CC, U+6DF1, U+90B1;
+}
+
 :root {
   color-scheme: light;
   --page: #f4f2f2;
@@ -12,7 +29,8 @@
   --cover: #231c21;
   --cover-ink: #fff7f2;
   --cover-accent: #f0baa2;
-  --serif: Georgia, "Times New Roman", serif;
+  --serif: Newsreader, Georgia, "Times New Roman", serif;
+  --han-serif: "Noto Serif SC", "Songti SC", SimSun, serif;
   --body: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
@@ -199,10 +217,24 @@ a:focus-visible {
 }
 
 h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 1.2rem;
   margin-top: 0.7rem;
   font-size: 5.4rem;
-  line-height: 1.02;
+  font-weight: 450;
+  line-height: 0.98;
   overflow-wrap: anywhere;
+}
+
+.chinese-name {
+  align-self: baseline;
+  padding-left: 0.75rem;
+  border-left: 1px solid currentColor;
+  color: var(--cover-accent);
+  font: 500 1.65rem / 1.15 var(--han-serif);
+  white-space: nowrap;
 }
 
 .masthead-body {
@@ -496,6 +528,11 @@ h1 {
     font-size: 3.3rem;
   }
 
+  .chinese-name {
+    padding-left: 0.5rem;
+    font-size: 1.15rem;
+  }
+
   .masthead-body {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
@@ -552,6 +589,7 @@ h1 {
   }
 
   h1 {
+    column-gap: 0.7rem;
     font-size: 2.9rem;
   }
 
@@ -583,15 +621,19 @@ h1 {
   }
 
   .cover-image {
-    object-position: right center;
+    object-position: right 0%;
   }
 
   .identity {
-    padding-block: 1.15rem;
+    padding-block: 0.95rem;
   }
 
   h1 {
     font-size: 2.45rem;
+  }
+
+  .chinese-name {
+    font-size: 1rem;
   }
 
   .masthead-body {
