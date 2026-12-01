@@ -140,12 +140,10 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.motion-mark {
-  width: 1.75rem;
-  height: 1.25rem;
+.exposure-mark {
+  width: 1.35rem;
+  height: 1.35rem;
   flex: none;
-  color: var(--accent);
-  stroke-width: 1.2;
 }
 
 .nav-links,
@@ -455,8 +453,8 @@ h1 {
 }
 
 .closing-mark {
-  width: 2.25rem;
-  height: 1.6rem;
+  width: 1.65rem;
+  height: 1.65rem;
   margin-bottom: 0.65rem;
 }
 
